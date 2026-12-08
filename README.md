@@ -41,3 +41,17 @@ This folder contains the complete standalone **PHP / Laravel / MySQL / Bootstrap
 
 6. **Register your Admin account:**
    Click **Register** and create your account. The **first user registered** automatically receives the `admin` role with full access to the Admin Console, while subsequent registrations default to `member` (and can be promoted by an Admin).
+
+7. # TaskFlow
+
+A Laravel-based task management system.
+
+## Project Screenshot
+
+![TaskFlow Dashboard](screenshots/dashboard.png)
+![TaskFlow Dashboard](screenshots/admin_console.png)
+![TaskFlow Dashboard](screenshots/project_page.png)
+![TaskFlow Dashboard](screenshots/team_members_page.png)
+![TaskFlow Dashboard](screenshots/deadlines_page.png)
+![TaskFlow Dashboard](screenshots/register_page.png)
+![TaskFlow Dashboard](screenshots/login_page.png)
